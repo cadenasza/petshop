@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pet shop em [CIDADE] especializado em banho e tosa, consultas veterinárias e cuidados para cães e gatos. Amor e carinho que seu pet merece.">
+    <meta name="keywords" content="pet shop [CIDADE], banho e tosa [BAIRRO], veterinário [CIDADE], cuidados para cães e gatos">
+    <title>PetLove - Cuidado e Carinho para seu Pet em [CIDADE] | Banho e Tosa [BAIRRO]</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #e0f2fe 0%, #dbeafe 50%, #fef3c7 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 100;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Hero Section -->
+    <section class="gradient-bg min-h-screen flex items-center py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left space-y-6">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 leading-tight">
+                        Cuidado e carinho que seu pet <span class="text-orange-500">sente na pele</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 leading-relaxed">
+                        Seu melhor amigo merece mais que um serviço. Merece amor, atenção e profissionais que entendem cada latido, cada miado e cada olhar.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#contato" class="bg-green-500 hover:bg-green-600 text-white font-semibold py-4 px-8 rounded-full text-lg shadow-lg pulse-button flex items-center justify-center gap-2 transition">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                            Agendar pelo WhatsApp
+                        </a>
+                        <a href="#servicos" class="bg-white hover:bg-gray-50 text-gray-800 font-semibold py-4 px-8 rounded-full text-lg shadow-lg flex items-center justify-center gap-2 transition">
+                            Conhecer Serviços
+                        </a>
+                    </div>
+                    <div class="flex gap-8 justify-center md:justify-start pt-4">
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-orange-500">500+</p>
+                            <p class="text-sm text-gray-600">Pets Felizes</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-orange-500">10+</p>
+                            <p class="text-sm text-gray-600">Anos de Amor</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-3xl font-bold text-orange-500">100%</p>
+                            <p class="text-sm text-gray-600">Dedicação</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="rounded-3xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800" alt="Cachorro feliz após banho" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-orange-100 p-4 rounded-full">
+                                <i class="fas fa-heart text-3xl text-orange-500"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-gray-800">Cuidado Especial</p>
+                                <p class="text-sm text-gray-600">Com amor e carinho</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Muito mais que serviços, são <span class="text-orange-500">momentos especiais</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Cada detalhe pensado para que seu pet se sinta amado, seguro e feliz
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Serviço 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 p-8 rounded-3xl card-hover text-center">
+                    <div class="bg-blue-500 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shower text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Banho & Tosa</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Seu pet limpo, cheiroso e feliz. Produtos hipoalergênicos e toque suave para pets sensíveis.
+                    </p>
+                </div>
+                
+                <!-- Serviço 2 -->
+                <div class="bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-3xl card-hover text-center">
+                    <div class="bg-green-500 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-stethoscope text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Consultas</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Saúde em primeiro lugar. Veterinários que amam o que fazem e cuidam com responsabilidade.
+                    </p>
+                </div>
+                
+                <!-- Serviço 3 -->
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 p-8 rounded-3xl card-hover text-center">
+                    <div class="bg-orange-500 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bone text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Rações & Petiscos</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Nutrição de qualidade para uma vida longa e feliz. Marcas selecionadas para cada necessidade.
+                    </p>
+                </div>
+                
+                <!-- Serviço 4 -->
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 p-8 rounded-3xl card-hover text-center">
+                    <div class="bg-purple-500 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-paw text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Acessórios</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Do básico ao mimo: tudo para deixar seu pet confortável, seguro e estiloso.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais Section -->
+    <section class="py-20 px-4 bg-gradient-to-r from-blue-50 to-orange-50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Por que somos <span class="text-orange-500">diferentes</span>?
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Porque aqui, cada pet é tratado como parte da nossa família
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-orange-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Atendimento Carinhoso</h3>
+                    <p class="text-gray-600">Paciência e amor em cada interação</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-md text-blue-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Profissionais Qualificados</h3>
+                    <p class="text-gray-600">Equipe treinada e apaixonada</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-green-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Ambiente Seguro</h3>
+                    <p class="text-gray-600">Higiene e cuidado em todos os detalhes</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-hands-helping text-purple-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-2">Amor Genuíno</h3>
+                    <p class="text-gray-600">Tratamos cada pet como nosso</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Quem <span class="text-orange-500">ama</span>, recomenda
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Veja o que nossos clientes falam sobre nós
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-gradient-to-br from-blue-50 to-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "Meu Max nunca foi tão bem tratado! Ele volta pra casa feliz e cheiroso. A equipe é incrível, super atenciosa."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=1" alt="Cliente" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-bold text-gray-800">Maria Silva</p>
+                            <p class="text-sm text-gray-600">Dona do Max</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 2 -->
+                <div class="bg-gradient-to-br from-orange-50 to-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "Finalmente encontrei um lugar que trata minha gatinha com carinho. Ela é super medrosa e aqui ela se sente segura!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="Cliente" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-bold text-gray-800">João Oliveira</p>
+                            <p class="text-sm text-gray-600">Dono da Luna</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Depoimento 3 -->
+                <div class="bg-gradient-to-br from-green-50 to-white p-8 rounded-3xl shadow-lg">
+                    <div class="flex gap-1 mb-4">
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                        <i class="fas fa-star text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">
+                        "Profissionalismo e amor andam juntos aqui. Meu Thor adora vir, é como se fosse um passeio pra ele!"
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.pravatar.cc/150?img=8" alt="Cliente" class="w-12 h-12 rounded-full">
+                        <div>
+                            <p class="font-bold text-gray-800">Ana Costa</p>
+                            <p class="text-sm text-gray-600">Dona do Thor</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Galeria de Pets -->
+            <div class="mt-16">
+                <h3 class="text-3xl font-bold text-center text-gray-800 mb-8">Pets que confiaram em nós</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400" alt="Pet feliz" class="rounded-2xl shadow-lg h-64 object-cover w-full">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400" alt="Pet feliz" class="rounded-2xl shadow-lg h-64 object-cover w-full">
+                    <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400" alt="Pet feliz" class="rounded-2xl shadow-lg h-64 object-cover w-full">
+                    <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?w=400" alt="Pet feliz" class="rounded-2xl shadow-lg h-64 object-cover w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Localização Section -->
+    <section class="py-20 px-4 bg-gradient-to-br from-blue-50 to-orange-50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">
+                    Venha nos <span class="text-orange-500">conhecer</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Estamos no coração de [BAIRRO], em [CIDADE], esperando por vocês!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4 bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="bg-orange-100 p-4 rounded-full">
+                            <i class="fas fa-map-marker-alt text-orange-500 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Endereço</h3>
+                            <p class="text-gray-600">Rua Exemplo, 123 - [BAIRRO]<br>[CIDADE] - Estado</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="bg-blue-100 p-4 rounded-full">
+                            <i class="fas fa-clock text-blue-500 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Horário de Atendimento</h3>
+                            <p class="text-gray-600">
+                                Segunda a Sexta: 8h às 18h<br>
+                                Sábado: 8h às 14h<br>
+                                Domingo: Fechado
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start gap-4 bg-white p-6 rounded-2xl shadow-lg">
+                        <div class="bg-green-100 p-4 rounded-full">
+                            <i class="fas fa-phone text-green-500 text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-xl text-gray-800 mb-2">Contato</h3>
+                            <p class="text-gray-600">
+                                <a href="tel:11999999999" class="hover:text-orange-500">(11) 99999-9999</a><br>
+                                <a href="mailto:contato@petlove.com.br" class="hover:text-orange-500">contato@petlove.com.br</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="rounded-3xl overflow-hidden shadow-2xl h-96">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0978!2d-46.6333!3d-23.5505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDMzJzAxLjgiUyA0NsKwMzcnNTkuOSJX!5e0!3m2!1spt-BR!2sbr!4v1234567890" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final Section -->
+    <section id="contato" class="py-20 px-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                Pronto para ver seu pet ainda mais feliz?
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 opacity-90">
+                Agende agora mesmo e descubra por que somos a escolha de quem realmente ama seu pet
+            </p>
+            <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário para meu pet 🐾" 
+               target="_blank"
+               class="inline-flex items-center gap-3 bg-white text-orange-600 font-bold py-6 px-12 rounded-full text-xl shadow-2xl hover:shadow-xl hover:scale-105 transition transform">
+                <i class="fab fa-whatsapp text-3xl"></i>
+                Falar no WhatsApp Agora
+            </a>
+            
+            <div class="mt-12 flex flex-col md:flex-row gap-8 justify-center items-center text-sm opacity-90">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-2xl"></i>
+                    <span>Atendimento rápido</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-2xl"></i>
+                    <span>Sem compromisso</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-2xl"></i>
+                    <span>Resposta imediata</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">PetLove</h3>
+                    <p class="text-gray-400">
+                        Cuidando com amor dos seus melhores amigos desde 2015.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Links Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#servicos" class="hover:text-orange-400 transition">Serviços</a></li>
+                        <li><a href="#diferenciais" class="hover:text-orange-400 transition">Diferenciais</a></li>
+                        <li><a href="#contato" class="hover:text-orange-400 transition">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Redes Sociais</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="bg-gray-800 hover:bg-orange-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-orange-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-gray-800 hover:bg-orange-500 w-10 h-10 rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PetLove - Todos os direitos reservados. Feito com ❤️ para seu pet.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/5511999999999?text=Olá! Gostaria de agendar um horário para meu pet 🐾" 
+       target="_blank"
+       class="whatsapp-float bg-green-500 hover:bg-green-600 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl transition">
+        <i class="fab fa-whatsapp text-white text-3xl"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
